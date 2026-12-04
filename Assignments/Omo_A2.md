@@ -22,12 +22,21 @@ barplot(distribution,
 
 ### B
 ```R
-equal7 <- sum(results ==7)/length(results)
+equal7 <- mean(rolls==7)
+less7 <- mean(rolls < 7)
+more7 <- mean(rolls > 7)
+
+equal7
+less7
+more7
 ```
 ### C
 
-### D
-
+```R
+probability <- less 7^3 * equal7^2
+probability * 100
+Output: 0.1981633
+```
 ## 2. Final Grade 
 ### A
 
