@@ -1,10 +1,29 @@
 # Assignment 2 
 
 ## 1. Loaded Dice 
-### A
+### A- reword 
+```R
+set.seed(123)
+
+roll_dice <- function(n) {
+  dice1 <- sample(1:6,n, replace = TRUE)
+  dice2 <- sample(1:6,n, replace = TRUE)
+  total <- dice1 + dice2
+  return(total)
+}
+results <- roll_dice(100000)
+distribution <- table(results)/length(results)
+distribution
+barplot(distribution,
+  main = "Distribution of Two Fair Dice"
+  xlab= "Sum of Dice"
+  ylab = "Probability")
+```
 
 ### B
-
+```R
+equal7 <- sum(results ==7)/length(results)
+```
 ### C
 
 ### D
