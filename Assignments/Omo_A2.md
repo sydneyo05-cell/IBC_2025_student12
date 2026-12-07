@@ -170,5 +170,14 @@ in SampleList.txt. The download_clean_qc.sh script is used
 to download, filter, and calculate quality control metrics
 for the genetic sequence data.
 ### B
+```R
+# Create a folder with my name
+mkdir Sydney_Omo
 
+# Navigate into my folder
+cd Sydney_Omo
+
+# Confirm my location
+pwd
+Output: /scratch/marquezlab/BIOL2214/Sydney_Omo
 ### C
