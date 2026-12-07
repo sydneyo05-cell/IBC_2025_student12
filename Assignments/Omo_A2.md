@@ -22,6 +22,7 @@ probs# Display probabilities
 
 barplot(probs, xlab="Sum of Dice", ylab="Probability")# Visualize the results
 ```
+Explanation: The function randomly samples numbers between 1 and 6 for two fair dice and returns their sum. I simulated 100,000 rolls to estimate the probability distribution. I then divided the frequency of each sum by the total number of simulations and created a barplot to visualize the results.
 ### B
 ```R
 equal7 <- sum(results == 7)/nExp # Probability of rolling exactly 7
