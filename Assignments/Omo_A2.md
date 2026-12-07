@@ -180,4 +180,13 @@ cd Sydney_Omo
 # Confirm my location
 pwd
 Output: /scratch/marquezlab/BIOL2214/Sydney_Omo
+```
 ### C
+```R
+for sample in `cat ../SampleList.txt`; do
+  sbatch --account=biol2214 --cpus-per-task=2 --mem=8G --export=ALL,sample=$sample --output=$sample.log ../download_clean_qc.sh || break
+done
+
+# Check job status
+squeue -u $USER
+```
