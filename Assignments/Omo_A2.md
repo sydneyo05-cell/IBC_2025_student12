@@ -36,11 +36,11 @@ less7
 more7
 Output:
 > equal7
-[1] 0.16755
+[1] 0.16629
 > less7
-[1] 0.41554
+[1] 0.4187
 > more7
-[1] 0.41691
+[1]  0.41501
 ```
 ### C
 
@@ -48,7 +48,7 @@ Output:
 probability <- less7 * less7 * less7 * equal7 * equal7 # Calculate the probability of winning all five bets
 
 probability * 100 # Display the probability as a percentage
-Output: [1] 0.2014315
+Output: [1] 0.2029743
 ```
 ## 2. Final Grade 
 ### A
