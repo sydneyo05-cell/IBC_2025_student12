@@ -1,7 +1,7 @@
 # Assignment 2 
 
 ## 1. Loaded Dice 
-### A- reword 
+### A
 ```R
 # Create a function to simulate rolling two dice
 roll_dice <- function(n) {
@@ -21,7 +21,7 @@ probs <- table(results)/nExp# Calculate probabilities
 probs# Display probabilities
 
 barplot(probs, xlab="Sum of Dice", ylab="Probability")# Visualize the results
-
+```
 ### B
 ```R
 equal7 <- sum(results == 7)/nExp # Probability of rolling exactly 7
