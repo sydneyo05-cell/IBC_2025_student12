@@ -141,7 +141,34 @@ Output:[1] "C+" "D-" "C-" "B"  "C"  "D+"
 ## 3. Parallelize that!
 
 ### A
+## 3. Parallelize That!
 
+### A. Connecting to TinkerCliffs
+
+I logged into the TinkerCliffs HPC cluster using
+Virginia Tech's Open OnDemand portal.
+
+```bash
+# Navigate to the assignment directory
+cd /scratch/marquezlab/BIOL2214/
+
+# View the files in the directory
+ls
+
+# View the list of accession numbers
+cat SampleList.txt
+
+# View the script
+cat download_clean_qc.sh
+```
+
+**Explanation:**
+
+I connected to TinkerCliffs and navigated to the BIOL2214
+directory. I used cat to view the NCBI accession numbers
+in SampleList.txt. The download_clean_qc.sh script is used
+to download, filter, and calculate quality control metrics
+for the genetic sequence data.
 ### B
 
 ### C
