@@ -102,7 +102,6 @@ Output:[1] 79.47477 62.73705 72.38841 85.54977
 [5] 76.25614 68.55705
 ```
 ### D
-# Create a function to assign letter grades
 ```R
 letter_grade <- function(grade) { # used the letter grade chart from Github to assign the letter grade with final grade value 
   if (grade >= 93) "A"
