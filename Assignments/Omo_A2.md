@@ -3,39 +3,52 @@
 ## 1. Loaded Dice 
 ### A- reword 
 ```R
-set.seed(123)
-
+# Create a function to simulate rolling two dice
 roll_dice <- function(n) {
-  dice1 <- sample(1:6,n, replace = TRUE)
-  dice2 <- sample(1:6,n, replace = TRUE)
-  total <- dice1 + dice2
-  return(total)
+
+  # Randomly sample numbers 1 through 6
+  dice1 <- sample(1:6, size=n, replace=T)
+  dice2 <- sample(1:6, size=n, replace=T)
+
+  return(dice1 + dice2)# Return the sum of the dice
 }
-results <- roll_dice(100000)
-distribution <- table(results)/length(results)
-distribution
-barplot(distribution,
-  main = "Distribution of Two Fair Dice"
-  xlab= "Sum of Dice"
-  ylab = "Probability")
-```
+
+nExp <- 100000# Define the number of simulations
+
+results <- roll_dice(nExp)# Simulate the dice rolls
+probs <- table(results)/nExp# Calculate probabilities
+
+probs# Display probabilities
+
+barplot(probs, xlab="Sum of Dice", ylab="Probability")# Visualize the results
 
 ### B
 ```R
-equal7 <- mean(rolls==7)
-less7 <- mean(rolls < 7)
-more7 <- mean(rolls > 7)
+equal7 <- sum(results == 7)/nExp # Probability of rolling exactly 7
 
+less7 <- sum(results < 7)/nExp # Probability of rolling less than 7
+
+more7 <- sum(results > 7)/nExp # Probability of rolling more than 7
+
+# Display probabilities
 equal7
 less7
 more7
+Output:
+> equal7
+[1] 0.16755
+> less7
+[1] 0.41554
+> more7
+[1] 0.41691
 ```
 ### C
 
 ```R
-probability <- less 7^3 * equal7^2
-probability * 100
-Output: 0.1981633
+probability <- less7 * less7 * less7 * equal7 * equal7 # Calculate the probability of winning all five bets
+
+probability * 100 # Display the probability as a percentage
+Output: [1] 0.2014315
 ```
 ## 2. Final Grade 
 ### A
