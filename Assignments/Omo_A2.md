@@ -43,6 +43,7 @@ Output:
 > more7
 [1]  0.41501
 ```
+Explanation: I calculated the probability of each outcome by dividing the number of simulations that met each condition by the total number of simulations. The probability of rolling exactly 7 was 16.629%, less than 7 was 41.87%, and more than 7 was 41.501%.
 ### C
 
 ```R
@@ -51,6 +52,7 @@ probability <- less7 * less7 * less7 * equal7 * equal7 # Calculate the probabili
 probability * 100 # Display the probability as a percentage
 Output: [1] 0.2029743
 ```
+Explanation: Since each dice roll is independent, I multiplied the probability of rolling less than 7 three times by the probability of rolling exactly 7 twice. I then multiplied the result by 100 to express it as a percentage. The probability of my friend winning all five bets by chance is approximately 0.203%. Although this is unlikely, it does not necessarily prove that the dice are loaded.
 ## 2. Final Grade 
 ### A
 ```R
