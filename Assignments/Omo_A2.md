@@ -180,6 +180,10 @@ cd Sydney_Omo
 # Confirm my location
 pwd
 Output: /scratch/marquezlab/BIOL2214/Sydney_Omo
+**Explanation:**
+
+I used mkdir to create a folder with my name, cd to
+navigate into the folder, and pwd to confirm my location.
 ```
 ### C
 ```R
@@ -189,4 +193,15 @@ done
 
 # Check job status
 squeue -u $USER
+**Explanation:**
+
+I used a for loop to submit one job for each accession
+number. Each job requested two CPUs and 8 GB of memory.
+I used squeue to check the status of the jobs.
+
+**Results:**
+
+All 58 jobs were successfully submitted. When I checked
+the job status, five jobs were running and the remaining
+jobs were pending.
 ```
