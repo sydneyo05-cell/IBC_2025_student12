@@ -170,7 +170,7 @@ in SampleList.txt. The download_clean_qc.sh script is used
 to download, filter, and calculate quality control metrics
 for the genetic sequence data.
 ### B
-```R
+```bash
 # Create a folder with my name
 mkdir Sydney_Omo
 
@@ -179,20 +179,22 @@ cd Sydney_Omo
 
 # Confirm my location
 pwd
-Output: /scratch/marquezlab/BIOL2214/Sydney_Omo
+# Output: /scratch/marquezlab/BIOL2214/Sydney_Omo
+
 **Explanation:**
 
 I used mkdir to create a folder with my name, cd to
 navigate into the folder, and pwd to confirm my location.
 ```
 ### C
-```R
+```bash
 for sample in `cat ../SampleList.txt`; do
   sbatch --account=biol2214 --cpus-per-task=2 --mem=8G --export=ALL,sample=$sample --output=$sample.log ../download_clean_qc.sh || break
 done
 
 # Check job status
 squeue -u $USER
+```
 **Explanation:**
 
 I used a for loop to submit one job for each accession
