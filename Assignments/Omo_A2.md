@@ -57,18 +57,22 @@ final_grade <- function(P, A, G, topic, presentation, report, final) { #function
 ```
 ### B
 ```
-grades$FinalGrade <- NA # creates an empty column to store final grades 
+FinalGrade <- c() #creates an empty vector to store the final grades
 
-for (i in 1:nrow(grades)) { # loops through each students in the dataset 
-  grades$FinalGrade[i] <- final_grade( # uses the function from part A to calculate the grade
-    unlist(grades[i, 2:12]), # grades for practicals
-    unlist(grades[i, 13:14]), # grades for assignments
-    unlist(grades[i, 15:16]), # grades for peer grades assignments
-    grades[i, 17], # grades for project topic
-    grades[i, 18], # grades for project proposal 
-    grades[i, 19],  # final report grade
-    grades[i, 20]) # final project grade
+for (student in 1:nrow(grades)) { #loops through each student 
+
+# Calculate and save each student's final grade
+FinalGrade[student] <- final_grade(
+    sapply(grades[student, 2:12], mean),  # Practicals
+    sapply(grades[student, 13:14], mean), # Assignments
+    sapply(grades[student, 15:16], mean), # Peer grading
+    grades[student, 17], # Project topic
+    grades[student, 18], # Proposal presentation
+    grades[student, 19], # Final report
+    grades[student, 20]) # Final presentation
 }
+
+grades$FinalGrade <- FinalGrade # Add final grades to the dataset
 
 head(grades$FinalGrade) # displays the final grade for the first 6 students  
 Output:[1] 79.47477 62.73705 72.38841 85.54977
@@ -77,21 +81,51 @@ Output:[1] 79.47477 62.73705 72.38841 85.54977
 ### C
 ``` R
 system.time({
-  P <- apply(grades[,2:12], 1, mean)
-  A <- apply(grades[,13:14], 1, mean)
-  G <- apply(grades[,15:16], 1, mean)
 
-  FP <- 0.05*grades[,17] + 0.10*grades[,18] +
-        0.425*grades[,19] + 0.425*grades[,20]
+  # Calculate the average for each category
+  practicals <- apply(grades[,2:12], 1, mean)
+  assignments <- apply(grades[,13:14], 1, mean)
+  peer <- apply(grades[,15:16], 1, mean)
 
-  grades$VectorGrade <- 0.4*P + 0.15*A + 0.15*G + 0.3*FP
+  # Calculate the final project grade
+  project <- 0.05*grades[,17] + 0.10*grades[,18] +
+             0.425*grades[,19] + 0.425*grades[,20]
+
+  # Calculate the final grade
+  grades$VectorGrade <- 0.4*practicals + 0.15*assignments +
+                        0.15*peer + 0.3*project
 })
+
+# Display the first six final grades
+head(grades$VectorGrade)
 Output:[1] 79.47477 62.73705 72.38841 85.54977
 [5] 76.25614 68.55705
 ```
-head(grades$VectorGrade)
 ### D
+# Create a function to assign letter grades
+```R
+letter_grade <- function(grade) { # used the letter grade chart from Github to assign the letter grade with final grade value 
+  if (grade >= 93) "A"
+  else if (grade >= 90) "A-"
+  else if (grade >= 87) "B+"
+  else if (grade >= 83) "B"
+  else if (grade >= 80) "B-"
+  else if (grade >= 77) "C+"
+  else if (grade >= 73) "C"
+  else if (grade >= 70) "C-"
+  else if (grade >= 67) "D+"
+  else if (grade >= 63) "D"
+  else if (grade >= 60) "D-"
+  else "F"
+}
 
+# Apply the function to all students
+grades$LetterGrade <- sapply(grades$FinalGrade, letter_grade)
+
+# Display the first six letter grades
+head(grades$LetterGrade)
+Output:[1] "C+" "D-" "C-" "B"  "C"  "D+"
+```
 ## 3. Parallelize that!
 
 ### A
