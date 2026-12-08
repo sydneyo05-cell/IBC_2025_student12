@@ -218,7 +218,7 @@ Explanation: I used a for loop to submit one job for each of the 58 accession nu
 Results: All 58 jobs were submitted successfully. When I checked the job status, five jobs were running and 53 jobs were pending.
 
 # Check if the jobs completed
-sacct -u $USER --starttime=2026-12-04 --format=JobID,State,ExitCode
+sacct -X -u $USER --format=JobID,State,ExitCode
 Output:
 JobID             State ExitCode 
 ------------ ---------- -------- 
@@ -280,8 +280,6 @@ JobID             State ExitCode
 9361986       COMPLETED      0:0 
 9361987       COMPLETED      0:0 
 9361988       COMPLETED      0:0 
-# View the generated files
-ls
 # View the generated files
 ls
 
