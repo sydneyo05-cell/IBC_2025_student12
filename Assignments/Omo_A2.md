@@ -159,7 +159,9 @@ grades$LetterGrade <- sapply(grades$FinalGrade, letter_grade)
 head(grades$LetterGrade)
 Output:[1] "C+" "D-" "C-" "B"  "C"  "D+"
 ```
-Explanation: I created a function that assigns a letter grade based on the grading scale provided in the assignment. I used sapply() to apply this function to each student's final grade and added the letter grades as a new column in the dataset.
+Explanation: I created a function that converts numerical grades into letter grades using the grading scale provided in the assignment. I used sapply() to assign a letter grade to each student and added the results as a new column in the dataset.
+
+Results: The first six students received a C+, D-, C-, B, C, and D+. These letter grades match their numerical grades calculated in Part B.
 ## 3. Parallelize that!
 ### A. Connecting to TinkerCliffs
 
