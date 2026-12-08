@@ -219,7 +219,67 @@ Results: All 58 jobs were submitted successfully. When I checked the job status,
 
 # Check if the jobs completed
 sacct -u $USER --starttime=2026-12-04 --format=JobID,State,ExitCode
-
+Output:
+JobID             State ExitCode 
+------------ ---------- -------- 
+9361931       COMPLETED      0:0 
+9361932       COMPLETED      0:0 
+9361933       COMPLETED      0:0 
+9361934       COMPLETED      0:0 
+9361935       COMPLETED      0:0 
+9361936       COMPLETED      0:0 
+9361937       COMPLETED      0:0 
+9361938       COMPLETED      0:0 
+9361939       COMPLETED      0:0 
+9361940       COMPLETED      0:0 
+9361941       COMPLETED      0:0 
+9361942       COMPLETED      0:0 
+9361943       COMPLETED      0:0 
+9361944       COMPLETED      0:0 
+9361945       COMPLETED      0:0 
+9361946       COMPLETED      0:0 
+9361947       COMPLETED      0:0 
+9361948       COMPLETED      0:0 
+9361949       COMPLETED      0:0 
+9361950       COMPLETED      0:0 
+9361951       COMPLETED      0:0 
+9361952       COMPLETED      0:0 
+9361953       COMPLETED      0:0 
+9361954       COMPLETED      0:0 
+9361955       COMPLETED      0:0 
+9361956       COMPLETED      0:0 
+9361957       COMPLETED      0:0 
+9361958       COMPLETED      0:0 
+9361959       COMPLETED      0:0 
+9361960       COMPLETED      0:0 
+9361961       COMPLETED      0:0 
+9361962       COMPLETED      0:0 
+9361963       COMPLETED      0:0 
+9361964       COMPLETED      0:0 
+9361965       COMPLETED      0:0 
+9361966       COMPLETED      0:0 
+9361967       COMPLETED      0:0 
+9361968       COMPLETED      0:0 
+9361969       COMPLETED      0:0 
+9361970       COMPLETED      0:0 
+9361971       COMPLETED      0:0 
+9361972       COMPLETED      0:0 
+9361973       COMPLETED      0:0 
+9361974       COMPLETED      0:0 
+9361975       COMPLETED      0:0 
+9361976       COMPLETED      0:0 
+9361977       COMPLETED      0:0 
+9361978       COMPLETED      0:0 
+9361979       COMPLETED      0:0 
+9361980       COMPLETED      0:0 
+9361981       COMPLETED      0:0 
+9361982       COMPLETED      0:0 
+9361983       COMPLETED      0:0 
+9361984       COMPLETED      0:0 
+9361985       COMPLETED      0:0 
+9361986       COMPLETED      0:0 
+9361987       COMPLETED      0:0 
+9361988       COMPLETED      0:0 
 # View the generated files
 ls
 # View the generated files
