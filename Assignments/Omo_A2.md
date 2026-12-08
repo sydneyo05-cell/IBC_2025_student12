@@ -290,4 +290,4 @@ Output: 116
 find . -mindepth 1 -maxdepth 1 -type d | wc -l
 Output: 58
 ```
-Explanation: I checked my jobs with sacct, and all 58 finished successfully. Then I counted my files. I had 116 HTML, 116 FASTQ, and 116 ZIP files (2 of each per sample), plus 58 folders.
+Explanation: I used the sacct command to check the status of my submitted jobs and make sure they finished without errors. All 58 jobs completed successfully. I then counted the files and confirmed that I had 116 HTML files, 116 FASTQ files, and 116 ZIP files (two of each per sample), along with 58 folders.
