@@ -296,5 +296,4 @@ find . -maxdepth 1 -name "*.zip" | wc -l
 find . -mindepth 1 -maxdepth 1 -type d | wc -l
 # Output: 58
 
-Explanation: I used sacct to check if the jobs completed successfully and ls to view the files in my folder.
-```
+Explanation: Explanation: I checked my jobs with sacct, and all 58 finished successfully. Then I counted my files. I had 116 HTML, 116 FASTQ, and 116 ZIP files (2 of each per sample), plus 58 folders.
