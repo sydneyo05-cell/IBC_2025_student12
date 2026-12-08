@@ -164,7 +164,7 @@ Explanation: I created a function that assigns a letter grade based on the gradi
 ### A. Connecting to TinkerCliffs
 
 I logged into the TinkerCliffs HPC cluster using
-Virginia Tech's Open OnDemand portal.
+Virginia Tech's Open OnDemand portal and a VPN since i was off campus. 
 
 ```bash
 
@@ -186,15 +186,12 @@ to download, filter, and calculate quality control metrics
 for the genetic sequence data.
 ### B
 ```bash
-# Create a folder with my name
-mkdir Sydney_Omo
+mkdir Sydney_Omo # Create a folder with my name
 
-# Navigate into my folder
-cd Sydney_Omo
+cd Sydney_Omo # Navigate into my folder
 
-# Confirm my location
-pwd
-# Output: /scratch/marquezlab/BIOL2214/Sydney_Omo
+pwd # check my location 
+Output: /scratch/marquezlab/BIOL2214/Sydney_Omo
 
 **Explanation:**
 
@@ -207,15 +204,13 @@ for sample in `cat ../SampleList.txt`; do
   sbatch --account=biol2214 --cpus-per-task=2 --mem=8G --export=ALL,sample=$sample --output=$sample.log ../download_clean_qc.sh || break
 done
 
-# Check job status
-squeue -u $USER
+squeue -u $USER # Check job status
 
-Explanation: I used a for loop to submit one job for each of the 58 accession numbers. Each job requested two CPUs and 8 GB of memory. I used squeue to check the status of the jobs.
+Explanation: I used a for loop to submit one job for each of the 58 accession numbers. Each job requested two CPUs and 8 GB of memory. I used squeue to check the status of the jobs and it said it was done. 
 
 Results: All 58 jobs were submitted successfully. When I checked the job status, five jobs were running and 53 jobs were pending.
 
-# Check if the jobs completed
-sacct -X -u $USER --format=JobID,State,ExitCode
+sacct -X -u $USER --format=JobID,State,ExitCode # Check if the jobs completed
 Output:
 JobID             State ExitCode 
 ------------ ---------- -------- 
@@ -276,21 +271,23 @@ JobID             State ExitCode
 9361985       COMPLETED      0:0 
 9361986       COMPLETED      0:0 
 9361987       COMPLETED      0:0 
-9361988       COMPLETED      0:0 
-# View the generated files
-ls
+9361988       COMPLETED      0:0
+
+# this output verifies that the code is complete
+
+ls # lists the files 
 
 # Count the generated files and folders
-find . -maxdepth 1 -name "*.html" | wc -l
-# Output: 116
+find . -maxdepth 1 -name "*.html" | wc -l 
+Output: 116
 
 find . -maxdepth 1 -name "*.fastq.gz" | wc -l
-# Output: 116
+Output: 116
 
 find . -maxdepth 1 -name "*.zip" | wc -l
-# Output: 116
+Output: 116
 
 find . -mindepth 1 -maxdepth 1 -type d | wc -l
-# Output: 58
+Output: 58
 
 Explanation: Explanation: I checked my jobs with sacct, and all 58 finished successfully. Then I counted my files. I had 116 HTML, 116 FASTQ, and 116 ZIP files (2 of each per sample), plus 58 folders.
