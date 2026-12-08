@@ -161,10 +161,6 @@ Output:[1] "C+" "D-" "C-" "B"  "C"  "D+"
 ```
 Explanation: I created a function that assigns a letter grade based on the grading scale provided in the assignment. I used sapply() to apply this function to each student's final grade and added the letter grades as a new column in the dataset.
 ## 3. Parallelize that!
-
-### A
-## 3. Parallelize That!
-
 ### A. Connecting to TinkerCliffs
 
 I logged into the TinkerCliffs HPC cluster using
