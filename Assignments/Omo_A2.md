@@ -103,7 +103,7 @@ loop_time # Display execution time
 Explanation: I used a for loop to go through each student and calculate their final grade using the function from Part A. I stored the final grades in a vector and added them as a new column in the dataset. I also used system.time() to see how long the code took to run.
 ### C
 ``` R
-system.time({
+vector_time <- system.time({
 
   # Calculate the average for each category
   practicals <- apply(grades[,2:12], 1, mean)
@@ -129,8 +129,8 @@ Output: TRUE # this is good and what we want
 
 vector_time
 Output:
-user  system elapsed 
-  0.001   0.000   0.000 
+ user  system elapsed 
+  0.000   0.000   0.001 
 ```
 Explanation: I used apply() to calculate the average grades for each category. I then used these averages to calculate the final grades for all students without using a for loop. I compared the execution times and used all.equal() to make sure both methods gave the same results.
 
