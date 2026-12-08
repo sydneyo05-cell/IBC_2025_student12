@@ -92,7 +92,7 @@ FinalGrade[student] <- final_grade(
 }
 
 grades$FinalGrade <- FinalGrade # Add final grades to the dataset
-
+})
 head(grades$FinalGrade) # displays the final grade for the first 6 students  
 Output:[1] 79.47477 62.73705 72.38841 85.54977
 [5] 76.25614 68.55705
