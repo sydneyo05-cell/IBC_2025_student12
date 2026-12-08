@@ -241,7 +241,6 @@ find . -maxdepth 1 -name "*.zip" | wc -l
 
 find . -mindepth 1 -maxdepth 1 -type d | wc -l
 # Output: 58
-<img width="1470" height="956" alt="Screenshot 2026-12-07 at 19 25 30" src="https://github.com/user-attachments/assets/6f805e71-01dd-4f97-abd9-0a023155ab14" />
 
 Explanation: I used sacct to check if the jobs completed successfully and ls to view the files in my folder.
 ```
