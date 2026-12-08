@@ -216,16 +216,32 @@ done
 
 # Check job status
 squeue -u $USER
-```
-**Explanation:**
 
-I used a for loop to submit one job for each accession
-number. Each job requested two CPUs and 8 GB of memory.
-I used squeue to check the status of the jobs.
+Explanation: I used a for loop to submit one job for each of the 58 accession numbers. Each job requested two CPUs and 8 GB of memory. I used squeue to check the status of the jobs.
 
-**Results:**
+Results: All 58 jobs were submitted successfully. When I checked the job status, five jobs were running and 53 jobs were pending.
 
-All 58 jobs were successfully submitted. When I checked
-the job status, five jobs were running and the remaining
-jobs were pending.
+# Check if the jobs completed
+sacct -u $USER --starttime=2026-12-04 --format=JobID,State,ExitCode
+
+# View the generated files
+ls
+# View the generated files
+ls
+
+# Count the generated files and folders
+find . -maxdepth 1 -name "*.html" | wc -l
+# Output: 116
+
+find . -maxdepth 1 -name "*.fastq.gz" | wc -l
+# Output: 116
+
+find . -maxdepth 1 -name "*.zip" | wc -l
+# Output: 116
+
+find . -mindepth 1 -maxdepth 1 -type d | wc -l
+# Output: 58
+<img width="1470" height="956" alt="Screenshot 2026-12-07 at 19 25 30" src="https://github.com/user-attachments/assets/6f805e71-01dd-4f97-abd9-0a023155ab14" />
+
+Explanation: I used sacct to check if the jobs completed successfully and ls to view the files in my folder.
 ```
