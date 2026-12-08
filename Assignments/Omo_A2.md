@@ -167,17 +167,14 @@ I logged into the TinkerCliffs HPC cluster using
 Virginia Tech's Open OnDemand portal.
 
 ```bash
-# Navigate to the assignment directory
-cd /scratch/marquezlab/BIOL2214/
 
-# View the files in the directory
-ls
+cd /scratch/marquezlab/BIOL2214/ # Navigate to the assignment directory
 
-# View the list of accession numbers
-cat SampleList.txt
+ls # View the files in the directory
 
-# View the script
-cat download_clean_qc.sh
+cat SampleList.txt # View the list of accession numbers
+
+cat download_clean_qc.sh # View the script that was given with our A2
 ```
 
 **Explanation:**
