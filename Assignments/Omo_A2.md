@@ -179,9 +179,7 @@ cat SampleList.txt # View the list of accession numbers
 cat download_clean_qc.sh # View the script that was given with our A2
 ```
 
-**Explanation:**
-
-I connected to TinkerCliffs and navigated to the BIOL2214
+Explanation: I connected to TinkerCliffs and navigated to the BIOL2214
 directory. I used cat to view the NCBI accession numbers
 in SampleList.txt. The download_clean_qc.sh script is used
 to download, filter, and calculate quality control metrics
