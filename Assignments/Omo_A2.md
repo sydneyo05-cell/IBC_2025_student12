@@ -192,12 +192,10 @@ cd Sydney_Omo # Navigate into my folder
 
 pwd # check my location 
 Output: /scratch/marquezlab/BIOL2214/Sydney_Omo
-
-**Explanation:**
-
-I used mkdir to create a folder with my name, cd to
-navigate into the folder, and pwd to confirm my location.
 ```
+Explanation: I used mkdir to create a folder with my name, cd to
+navigate into the folder, and pwd to confirm my location.
+
 ### C
 ```bash
 for sample in `cat ../SampleList.txt`; do
