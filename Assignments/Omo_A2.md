@@ -73,7 +73,7 @@ final_grade <- function(P, A, G, topic, presentation, report, final) { #function
 ```
 Explanation: I imported the CSV file and looked at the data using head() and colnames(). I created a function that calculates a student's final grade using the grading percentages provided in the assignment.
 ### B
-```
+```R
 loop_time <- system.time({ # Measure the execution time of the loop
 
 FinalGrade <- c() #creates an empty vector to store the final grades
