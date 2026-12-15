@@ -30,7 +30,7 @@ length(garmin)
 ```R
 valid_nights <- list() 
 for (night in garmin) {
-   if (!is.null(night$sleepScore)) {
+if (!is.null(night$sleepScores)) {
        valid_nights <- c(valid_nights, list(night))
     }
  }
