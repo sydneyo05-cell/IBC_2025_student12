@@ -144,7 +144,13 @@ user  system elapsed
 
 ```
 ## Note 
-## Data Availability
+### Usage Instructions
+
+1. Download the R script and all four Garmin sleep JSON files included in this repository.
+2. Set the working directory to the folder containing the files.
+3. Install the jsonlite package if necessary using install.packages("jsonlite").
+4. Run the entire R script
+### Data Availability
 
 All four Garmin sleep JSON files used in this project are included in this repository. These files contain the 327 raw records used to produce the final cleaned dataset of 309 unique nights.
 
