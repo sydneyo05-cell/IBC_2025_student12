@@ -139,8 +139,8 @@ system.time({
         garmin <- c(garmin, data)
     }
 })
-user  system elapsed 
-  0.003   0.001   0.008 
+# user  system elapsed 
+#  0.003   0.001   0.008 
 
 ```
 ## Note 
