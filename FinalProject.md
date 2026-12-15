@@ -146,10 +146,12 @@ system.time({
 ## Note 
 ### Usage Instructions
 
-1. Download the R script and all four Garmin sleep JSON files included in this repository.
-2. Set the working directory to the folder containing the files.
+1. Download all four Garmin sleep JSON files included in this repository.
+2. Open RStudio and set the working directory to the folder containing the JSON files.
 3. Install the jsonlite package if necessary using install.packages("jsonlite").
-4. Run the entire R script
+4. Copy and execute the R code blocks provided in this document in sequential order.
+5. Review the cleaned dataset, correlation coefficients, scatterplots, and correlation heatmap.
+
 ### Data Availability
 
 All four Garmin sleep JSON files used in this project are included in this repository. These files contain the 327 raw records used to produce the final cleaned dataset of 309 unique nights.
