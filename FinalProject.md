@@ -35,7 +35,7 @@ for (night in garmin) {
     }
  }
 length(valid_nights)
-[1] 314
+# [1] 314
 ```
 ## Extract variables and clean data
 
