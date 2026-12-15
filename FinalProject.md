@@ -10,10 +10,11 @@ files <- list.files(
   pattern = "sleepData\\.json$",
   full.names = TRUE
 )
+length(files)
+
 ```
 ## Importing and Combining JSON Files
 ```R
-length(files)
 
 garmin <- list()
 for (file in files) {
